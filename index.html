@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SportClub — современный фитнес-клуб с онлайн-записью, персональными тренировками и гибким расписанием. Запишитесь на бесплатную экскурсию!">
+    <meta name="keywords" content="спортивный клуб, фитнес, тренировки, расписание, онлайн запись, персональный тренер, абонемент, групповые занятия">
+    <meta name="author" content="Чуканов Н.Р.">
+    <title>SportClub — Управление услугами и расписанием</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <i class="fas fa-dumbbell header__logo-icon"></i>
+                <span class="header__logo-text">SportClub</span>
+            </div>
+            
+            <nav class="header__nav">
+                <a href="#home" class="header__link">Главная</a>
+                <a href="#services" class="header__link">Услуги</a>
+                <a href="#schedule" class="header__link">Расписание</a>
+                <a href="#about" class="header__link">О нас</a>
+                <a href="#contact" class="header__link">Контакты</a>
+            </nav>
+            
+            <div class="header__actions">
+                <a href="tel:+79991234567" class="header__phone">
+                    <i class="fas fa-phone"></i> +7 (999) 123-45-67
+                </a>
+                <button class="header__menu-btn" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Ваш путь к здоровью начинается здесь</h1>
+                <p class="hero__subtitle">Современный спортивный клуб с умным расписанием и онлайн-записью</p>
+                <button class="hero__button" id="bookTourBtn">
+                    <i class="fas fa-calendar-alt"></i> Записаться на бесплатный тур
+                </button>
+            </div>
+            <div class="hero__image">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Спортзал" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust">
+        <div class="container trust__container">
+            <div class="trust__item">
+                <i class="fas fa-certificate trust__icon"></i>
+                <h3 class="trust__title">Сертифицированные тренеры</h3>
+            </div>
+            <div class="trust__item">
+                <i class="fas fa-shield-alt trust__icon"></i>
+                <h3 class="trust__title">Безопасность</h3>
+            </div>
+            <div class="trust__item">
+                <i class="fas fa-clock trust__icon"></i>
+                <h3 class="trust__title">24/7</h3>
+            </div>
+            <div class="trust__item">
+                <i class="fas fa-users trust__icon"></i>
+                <h3 class="trust__title">500+ клиентов</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <p class="section-subtitle">Выберите оптимальный вариант для достижения ваших целей</p>
+            
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-card__title">Групповые занятия</h3>
+                    <p class="service-card__desc">Йога, пилатес, функциональный тренинг, танцы</p>
+                    <ul class="service-card__list">
+                        <li><i class="fas fa-check"></i> Расписание онлайн</li>
+                        <li><i class="fas fa-check"></i> Разные уровни</li>
+                        <li><i class="fas fa-check"></i> Зал 100 м²</li>
+                    </ul>
+                    <button class="service-card__button">От 1 500 ₽/мес</button>
+                </div>
+                
+                <div class="service-card service-card--highlight">
+                    <div class="service-card__icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="service-card__title">Персональные тренировки</h3>
+                    <p class="service-card__desc">Индивидуальная программа с тренером</p>
+                    <ul class="service-card__list">
+                        <li><i class="fas fa-check"></i> Персональный план</li>
+                        <li><i class="fas fa-check"></i> Контроль питания</li>
+                        <li><i class="fas fa-check"></i> Гибкий график</li>
+                    </ul>
+                    <button class="service-card__button">От 2 500 ₽/тренировка</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="service-card__title">Онлайн-бронирование</h3>
+                    <p class="service-card__desc">Забронируйте зал или тренировку онлайн</p>
+                    <ul class="service-card__list">
+                        <li><i class="fas fa-check"></i> Бронирование 24/7</li>
+                        <li><i class="fas fa-check"></i> Уведомления</li>
+                        <li><i class="fas fa-check"></i> История занятий</li>
+                    </ul>
+                    <button class="service-card__button">Бесплатно</button>
+                </div>
+            </div>
+            
+            <!-- Price Table -->
+            <div class="pricing">
+                <h3 class="pricing__title">Прайс-лист (прозрачные цены)</h3>
+                <table class="pricing__table">
+                    <thead>
+                        <tr>
+                            <th>Тип абонемента</th>
+                            <th>Срок</th>
+                            <th>Занятия</th>
+                            <th>Цена</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Базовый</td>
+                            <td>1 месяц</td>
+                            <td>Групповые</td>
+                            <td>2 500 ₽</td>
+                        </tr>
+                        <tr>
+                            <td>Стандарт</td>
+                            <td>3 месяца</td>
+                            <td>Групповые + тренажеры</td>
+                            <td>6 000 ₽</td>
+                        </tr>
+                        <tr>
+                            <td>Премиум</td>
+                            <td>6 месяцев</td>
+                            <td>Все включено</td>
+                            <td>10 000 ₽</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <h2 class="section-title">Расписание занятий</h2>
+            <p class="section-subtitle">На этой неделе</p>
+            
+            <div class="schedule__days">
+                <button class="schedule__day schedule__day--active">Понедельник</button>
+                <button class="schedule__day">Вторник</button>
+                <button class="schedule__day">Среда</button>
+                <button class="schedule__day">Четверг</button>
+                <button class="schedule__day">Пятница</button>
+            </div>
+            
+            <div class="schedule__table">
+                <div class="schedule__item">
+                    <span class="schedule__time">09:00 - 10:00</span>
+                    <span class="schedule__class">Йога</span>
+                    <span class="schedule__trainer">Анна Петрова</span>
+                    <button class="schedule__book">Записаться</button>
+                </div>
+                <div class="schedule__item">
+                    <span class="schedule__time">11:00 - 12:00</span>
+                    <span class="schedule__class">Функциональный тренинг</span>
+                    <span class="schedule__trainer">Иван Сидоров</span>
+                    <button class="schedule__book">Записаться</button>
+                </div>
+                <div class="schedule__item">
+                    <span class="schedule__time">18:00 - 19:00</span>
+                    <span class="schedule__class">Пилатес</span>
+                    <span class="schedule__trainer">Мария Иванова</span>
+                    <button class="schedule__book">Записаться</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">О нас</h2>
+            
+            <div class="about__grid">
+                <div class="about__card">
+                    <h3 class="about__card-title">Наша команда</h3>
+                    <div class="team">
+                        <div class="team__member">
+                            <img src="https://images.unsplash.com/photo-1563122870-6b0b48a0af09?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Тренер" class="team__photo">
+                            <h4>Иван Сидоров</h4>
+                            <p>Фитнес-тренер, 10 лет опыта</p>
+                        </div>
+                        <div class="team__member">
+                            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Тренер" class="team__photo">
+                            <h4>Анна Петрова</h4>
+                            <p>Инструктор по йоге, 8 лет опыта</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about__card">
+                    <h3 class="about__card-title">Отзывы</h3>
+                    <div class="testimonial">
+                        <p class="testimonial__text">"Отличный клуб! Удобное расписание и онлайн-запись. Тренеры профессионалы!"</p>
+                        <p class="testimonial__author">— Ольга Смирнова</p>
+                    </div>
+                    <div class="testimonial">
+                        <p class="testimonial__text">"Занимаюсь 3 месяца, уже вижу результаты. Особенно нравится личный кабинет с историей тренировок."</p>
+                        <p class="testimonial__author">— Алексей Комаров</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FAQ -->
+            <div class="faq">
+                <h3 class="faq__title">Часто задаваемые вопросы</h3>
+                <div class="faq__item">
+                    <button class="faq__question">Как записаться на первое занятие?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq__answer">Через форму на сайте или по телефону. Первая тренировка — бесплатно!</div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">Можно ли редактировать профиль?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq__answer">Да, в личном кабинете вы можете изменить все данные, увидеть историю бронирования и настройки.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <h3 class="contact__info-title">Наши контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Спортивная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@sportclub.ru</p>
+                    <p><i class="fas fa-clock"></i> Пн-Вс: 6:00 - 23:00</p>
+                    
+                    <div class="contact__social">
+                        <a href="#" class="contact__social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="contact__social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="contact__social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="contact__social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    
+                    <!-- WhatsApp Widget -->
+                    <div class="whatsapp-widget">
+                        <a href="https://wa.me/79991234567" class="whatsapp-widget__link">
+                            <i class="fab fa-whatsapp"></i> Написать в WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact__form">
+                    <h3 class="contact__form-title">Форма обратной связи</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Ваше имя" class="contact__input" required>
+                        <input type="tel" placeholder="Телефон" class="contact__input" required>
+                        <input type="email" placeholder="Email" class="contact__input" required>
+                        <textarea placeholder="Сообщение" class="contact__textarea"></textarea>
+                        <button type="submit" class="contact__submit">Отправить</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="contact__map">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Карта расположения клуба</p>
+                    <small>Москва, ул. Спортивная, 15</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <i class="fas fa-dumbbell"></i> SportClub
+                </div>
+                
+                <div class="footer__nav">
+                    <a href="#home" class="footer__link">Главная</a>
+                    <a href="#services" class="footer__link">Услуги</a>
+                    <a href="#schedule" class="footer__link">Расписание</a>
+                    <a href="#about" class="footer__link">О нас</a>
+                    <a href="#contact" class="footer__link">Контакты</a>
+                </div>
+                
+                <div class="footer__copy">
+                    <p>© 2024 SportClub. Все права защищены.</p>
+                    <p>Разработка интерфейса: Чуканов Н.Р. ИСП-4109</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Booking -->
+    <div class="modal" id="bookingModal">
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h3 class="modal__title">Запись на бесплатный тур</h3>
+            <form id="bookingForm">
+                <input type="text" placeholder="ФИО" class="modal__input" required>
+                <input type="tel" placeholder="Телефон" class="modal__input" required>
+                <input type="email" placeholder="Email" class="modal__input" required>
+                <select class="modal__input">
+                    <option>Выберите удобное время</option>
+                    <option>10:00 - 12:00</option>
+                    <option>14:00 - 16:00</option>
+                    <option>18:00 - 20:00</option>
+                </select>
+                <button type="submit" class="modal__submit">Записаться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
